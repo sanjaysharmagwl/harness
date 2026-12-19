@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Pi local/private runtime state
+.pi/agent/auth.json
+.pi/agent/auth-profiles.json
+.pi/agent/models-store.json
+.pi/agent/sessions/
+.pi/agent/trust.json
+.pi/agent/bin/
