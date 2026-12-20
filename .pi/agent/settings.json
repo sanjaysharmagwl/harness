@@ -1,7 +1,10 @@
+
 {
   "lastChangelogVersion": "1.10.0",
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-5.6-luna",
   "hideThinkingBlock": false,
-  "deviceId": "61baf12f-75d8-47a5-a369-ff0e60704646"
+  "deviceId": "61baf12f-75d8-47a5-a369-ff0e60704646",
+  "externalEditor":"vi",
+  "theme":"dark"
 }
